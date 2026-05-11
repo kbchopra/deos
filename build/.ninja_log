@@ -1,0 +1,11 @@
+# ninja log v7
+42	2147	8001384972445413	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/cfg.cpp.obj	8914b6fb570bcff2
+38	2918	8001384972405393	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/async.cpp.obj	eeaf66250168470f
+52	2979	8001384972545506	CMakeFiles/spdlogger.dir/src/main.cpp.obj	957b293f66afc859
+33	3069	8001384972355372	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/file_sinks.cpp.obj	9a345b56780e978f
+30	3824	8001384972315445	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/color_sinks.cpp.obj	2ef97eb58bd04bbe
+26	3841	8001384972285384	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.obj	88be394c8cb2e293
+47	5590	8001384972495392	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/bundled_fmtlib_format.cpp.obj	c8d6c77d3f6325a5
+22	7490	8001384972245316	_deps/spdlog-build/CMakeFiles/spdlog.dir/src/spdlog.cpp.obj	5edf262a9ff23e41
+7491	7720	8001385046929222	_deps/spdlog-build/libspdlog.a	2a12245114a79a3c
+7720	7915	8001385049230447	spdlogger.exe	ba854e1f7d25556e

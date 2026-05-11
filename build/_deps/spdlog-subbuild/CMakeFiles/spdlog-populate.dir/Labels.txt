@@ -1,0 +1,14 @@
+# Target labels
+ spdlog-populate
+# Source files and their labels
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/CMakeFiles/spdlog-populate
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/CMakeFiles/spdlog-populate.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/CMakeFiles/spdlog-populate-complete.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-build.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-configure.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-download.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-install.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-mkdir.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-patch.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-test.rule
+C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-update.rule

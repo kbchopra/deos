@@ -1,0 +1,21 @@
+# ninja log v7
+2	67	8001382948386455	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-mkdir	35a8f0f1a4852589
+2	67	8001382948386455	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-mkdir	35a8f0f1a4852589
+67	19769	8001383145405240	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-download	fcef5a6eaeddcb68
+67	19769	8001383145405240	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-download	fcef5a6eaeddcb68
+19770	19925	8001383145475281	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-update	ccdb464acc65026e
+19770	19925	8001383145475281	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-update	ccdb464acc65026e
+19926	19994	8001383147645832	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-patch	bbb0f7b759c4a4c4
+19926	19994	8001383147645832	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-patch	bbb0f7b759c4a4c4
+19994	20060	8001383148315672	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-configure	fad3ccc78fd15ef7
+19994	20060	8001383148315672	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-configure	fad3ccc78fd15ef7
+20060	20124	8001383148955835	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-build	88298c05f416eea7
+20060	20124	8001383148955835	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-build	88298c05f416eea7
+20124	20195	8001383149655247	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-install	18536b7ef1f1de81
+20124	20195	8001383149655247	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-install	18536b7ef1f1de81
+20196	20261	8001383150325226	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-test	4d838790644f6b80
+20196	20261	8001383150325226	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-test	4d838790644f6b80
+20261	20353	8001383151245235	CMakeFiles/spdlog-populate-complete	6b732c455d627dce
+20261	20353	8001383151245235	spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-done	6b732c455d627dce
+20261	20353	8001383151245235	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/CMakeFiles/spdlog-populate-complete	6b732c455d627dce
+20261	20353	8001383151245235	C:/DEV/GHREPO/KBC/deos/build/_deps/spdlog-subbuild/spdlog-populate-prefix/src/spdlog-populate-stamp/spdlog-populate-done	6b732c455d627dce
